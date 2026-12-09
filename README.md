@@ -7,8 +7,6 @@ An agent-based model of armed groups contesting mining squares, 2009-2017. The p
 | `simple/` | the model, its tests, the V&V script, results and figures |
 | `data/processed/` | the three input files the model reads: `cells.csv`, `cell_panel.npz`, `prices.csv` |
 | `outputs/targets_observed.csv` | the observed patterns and pass ranges the model is scored against |
-| `context/` | project proposal, intermediate report, final-project requirements |
-| `archive/` | the earlier, larger model and everything else the simple model does not use |
 | `requirements.txt` | the four packages the simple model needs |
 
 ```bash

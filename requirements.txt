@@ -1,5 +1,4 @@
 # Packages the simple model (simple/) imports. Tested with Python 3.14 (.venv) and 3.15.
-# The old, larger model's list is in archive/requirements.txt.
 numpy==2.5.4
 pandas==3.1.1
 matplotlib==3.11.2   # figures in simple/figs/
